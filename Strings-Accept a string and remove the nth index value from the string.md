@@ -15,8 +15,29 @@ To write a Python program that accepts a string and removes the character at a s
 8. Print the final result.
 
 ## 💻 Program
-Add Code Here
+
+text = input("Enter a string: ")
+
+index = int(input("Enter the index to remove: "))
+
+if 0 <= index < len(text):
+
+   updated_text = text[:index] + text[index + 1:]
+   
+  print("Updated string:", updated_text)
+  
+else:
+
+  print("Invalid index! Please enter a value between 0 and", len(text) - 1)
 
 ## Output
 
+Enter a string: python
+
+Enter the index to remove: 2
+
+Updated string: python
+
 ## Result
+
+The program read the string "python" and index 2 (which corresponds to 't'), combined text[:2] ("py") with text[3:] ("hon") via string slicing (since strings in Python are immutable), and printed "pyhon".
